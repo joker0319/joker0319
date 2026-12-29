@@ -12,5 +12,5 @@
 ### 📊 Coding Stats
 - 💻 My LeetCode: **[https://leetcode.cn/u/dimoob/](https://leetcode.cn/u/dimoob/)**<span class="token entity" title="​">&#8203;</span>
 
-![LeetCode](https://stats.justsong.cn/api/leetcode/?username=Dimoob&cn=true&lang=zh-CN&theme=dark)
+![LeetCode](https://stats.justsong.cn/api/leetcode/?username=Dimoob&cn=true&lang=zh-CN)
 
