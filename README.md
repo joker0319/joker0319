@@ -10,8 +10,7 @@
 - 工具/框架: React
 
 ### 📊 Coding Stats
-- 💻 My LeetCode: **[https://leetcode.cn/u/dimoob/](https://leetcode.cn/u/dimoob/)**
+- 💻 My LeetCode: **[https://leetcode.cn/u/dimoob/](https://leetcode.cn/u/dimoob/)**<span class="token entity" title="​">&#8203;</span>
 
-### ✨ Fun Fact
-- 喜欢刷题、研究AI Agent相关技术
-- 偶尔分享学习笔记 📝
+![LeetCode Stats](https://leetcard.jacoblin.cool/Dimoob?site=cn&theme=light,dark)
+
